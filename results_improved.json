@@ -1,0 +1,172 @@
+[
+  {
+    "id": "d01",
+    "expected": {
+      "merchant": "City Store",
+      "date": null,
+      "total": 850,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "City Store",
+      "date": null,
+      "total": 850.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d02",
+    "expected": {
+      "merchant": "Al-Fatah Superstore",
+      "date": "2026-02-14",
+      "total": 470,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "Al-Fatah Superstore",
+      "date": "2026-02-14",
+      "total": 470.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d03",
+    "expected": {
+      "merchant": "Hot Spot Cafe",
+      "date": "2026-03-11",
+      "total": 500,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "Hot Spot Cafe",
+      "date": "2026-03-11",
+      "total": 500.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d04",
+    "expected": {
+      "merchant": "TechMart Online",
+      "date": "2026-01-20",
+      "total": 15.5,
+      "currency": "USD"
+    },
+    "actual": {
+      "merchant": "TechMart Online",
+      "date": "2026-01-20",
+      "total": 15.5,
+      "currency": "USD"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d05",
+    "expected": {
+      "merchant": "Green Pharmacy",
+      "date": null,
+      "total": 400,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "Green Pharmacy",
+      "date": null,
+      "total": 400.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d06",
+    "expected": {
+      "merchant": "Fresh Bakery",
+      "date": "2026-04-02",
+      "total": 1890,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "Fresh Bakery",
+      "date": "2026-04-02",
+      "total": 1890.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d07",
+    "expected": {
+      "merchant": "Star Mobile Shop",
+      "date": "2026-05-09",
+      "total": 1200,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "Star Mobile Shop",
+      "date": "2026-05-09",
+      "total": 1200.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d08",
+    "expected": {
+      "merchant": null,
+      "date": null,
+      "total": null,
+      "currency": null
+    },
+    "actual": {
+      "merchant": null,
+      "date": null,
+      "total": null,
+      "currency": null
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d09",
+    "expected": {
+      "merchant": "Ali Traders",
+      "date": "2026-06-15",
+      "total": 2350,
+      "currency": null
+    },
+    "actual": {
+      "merchant": "Ali Traders",
+      "date": "2026-06-15",
+      "total": 2350.0,
+      "currency": null
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d10",
+    "expected": {
+      "merchant": null,
+      "date": null,
+      "total": 300,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": null,
+      "date": null,
+      "total": 300.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  }
+]

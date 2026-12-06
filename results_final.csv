@@ -1,0 +1,6 @@
+id,expected,actual,error,fields_right
+h01,"{""merchant"": ""Metro Cash & Carry"", ""date"": ""2026-07-08"", ""total"": 2750, ""currency"": ""PKR""}","{""merchant"": ""Metro Cash & Carry"", ""date"": ""2026-07-08"", ""total"": 2750.0, ""currency"": ""PKR""}",,4
+h02,"{""merchant"": ""Sunrise Hotel"", ""date"": ""2026-08-21"", ""total"": 240, ""currency"": ""EUR""}","{""merchant"": ""Sunrise Hotel"", ""date"": ""2026-08-21"", ""total"": 240.0, ""currency"": ""EUR""}",,4
+h03,"{""merchant"": null, ""date"": null, ""total"": null, ""currency"": null}","{""merchant"": null, ""date"": null, ""total"": null, ""currency"": null}",,4
+h04,"{""merchant"": ""Lahore Tea House"", ""date"": ""2026-09-03"", ""total"": null, ""currency"": ""PKR""}","{""merchant"": ""Lahore Tea House"", ""date"": ""2026-09-03"", ""total"": null, ""currency"": ""PKR""}",,4
+h05,"{""merchant"": ""Bilal Electronics"", ""date"": ""2026-12-05"", ""total"": 8500, ""currency"": ""PKR""}","{""merchant"": ""Bilal Electronics"", ""date"": ""2026-12-05"", ""total"": 8500.0, ""currency"": ""PKR""}",,4

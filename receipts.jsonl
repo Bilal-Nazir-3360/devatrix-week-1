@@ -1,0 +1,15 @@
+{"id":"d01","split":"dev","receipt_text":"City Store | Total PKR 850","expected":{"merchant":"City Store","date":null,"total":850,"currency":"PKR"}}
+{"id":"d02","split":"dev","receipt_text":"Al-Fatah Superstore\nDate: 2026-02-14\nMilk 320\nBread 150\nTotal: PKR 470","expected":{"merchant":"Al-Fatah Superstore","date":"2026-02-14","total":470,"currency":"PKR"}}
+{"id":"d03","split":"dev","receipt_text":"Hot Spot Cafe | 11 March 2026 | Chai x2 300, Samosa 200 | Grand Total Rs. 500","expected":{"merchant":"Hot Spot Cafe","date":"2026-03-11","total":500,"currency":"PKR"}}
+{"id":"d04","split":"dev","receipt_text":"TechMart Online\nInvoice date: 2026-01-20\nUSB cable $12.50\nShipping $3.00\nTotal charged: USD 15.50","expected":{"merchant":"TechMart Online","date":"2026-01-20","total":15.5,"currency":"USD"}}
+{"id":"d05","split":"dev","receipt_text":"Green Pharmacy - Panadol 120, Cough syrup 280 - Total 400 PKR","expected":{"merchant":"Green Pharmacy","date":null,"total":400,"currency":"PKR"}}
+{"id":"d06","split":"dev","receipt_text":"Fresh Bakery 2026-04-02\nCake 1800\nSubtotal 1800\nTax 5% 90\nTotal 1890 PKR","expected":{"merchant":"Fresh Bakery","date":"2026-04-02","total":1890,"currency":"PKR"}}
+{"id":"d07","split":"dev","receipt_text":"Star Mobile Shop 2026-05-09\nPhone case 700\nScreen guard 500\nTotal: 1200\nCash received 2000\nChange 800\nPKR","expected":{"merchant":"Star Mobile Shop","date":"2026-05-09","total":1200,"currency":"PKR"}}
+{"id":"d08","split":"dev","receipt_text":"","expected":{"merchant":null,"date":null,"total":null,"currency":null}}
+{"id":"d09","split":"dev","receipt_text":"Ali Traders | 2026-06-15 | Total 2,350","expected":{"merchant":"Ali Traders","date":"2026-06-15","total":2350,"currency":null}}
+{"id":"d10","split":"dev","receipt_text":"*** thank you for shopping ***\nTotal 300 PKR","expected":{"merchant":null,"date":null,"total":300,"currency":"PKR"}}
+{"id":"h01","split":"heldout","receipt_text":"Metro Cash & Carry\nDate: 2026-07-08\nRice 5kg 1,650\nOil 2L 1,100\nTOTAL PKR 2,750","expected":{"merchant":"Metro Cash & Carry","date":"2026-07-08","total":2750,"currency":"PKR"}}
+{"id":"h02","split":"heldout","receipt_text":"Sunrise Hotel | Invoice 2026-08-21 | Room, 3 nights | Total due EUR 240","expected":{"merchant":"Sunrise Hotel","date":"2026-08-21","total":240,"currency":"EUR"}}
+{"id":"h03","split":"heldout","receipt_text":"   \n   ","expected":{"merchant":null,"date":null,"total":null,"currency":null}}
+{"id":"h04","split":"heldout","receipt_text":"Lahore Tea House 2026-09-03\nTea 150\nPastry 250\nAmount due: 400 (450 if paid by card) PKR","expected":{"merchant":"Lahore Tea House","date":"2026-09-03","total":null,"currency":"PKR"}}
+{"id":"h05","split":"heldout","receipt_text":"Bilal Electronics 5 Dec 2026 - Table fan 8,500 - Total Rs 8500/-","expected":{"merchant":"Bilal Electronics","date":"2026-12-05","total":8500,"currency":"PKR"}}

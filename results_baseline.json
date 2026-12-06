@@ -1,0 +1,157 @@
+[
+  {
+    "id": "d01",
+    "expected": {
+      "merchant": "City Store",
+      "date": null,
+      "total": 850,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "City Store",
+      "date": null,
+      "total": 850.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d02",
+    "expected": {
+      "merchant": "Al-Fatah Superstore",
+      "date": "2026-02-14",
+      "total": 470,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "Al-Fatah Superstore",
+      "date": "2026-02-14",
+      "total": 470.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d03",
+    "expected": {
+      "merchant": "Hot Spot Cafe",
+      "date": "2026-03-11",
+      "total": 500,
+      "currency": "PKR"
+    },
+    "actual": null,
+    "error": "2 validation errors for Receipt\ndate\n  Input should be a valid date or datetime, invalid character in year [type=date_from_datetime_parsing, input_value='11 March 2026', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing\ncurrency\n  Value error, currency must be a 3-letter code like PKR [type=value_error, input_value='Rs.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+    "fields_right": 0
+  },
+  {
+    "id": "d04",
+    "expected": {
+      "merchant": "TechMart Online",
+      "date": "2026-01-20",
+      "total": 15.5,
+      "currency": "USD"
+    },
+    "actual": {
+      "merchant": "TechMart Online",
+      "date": "2026-01-20",
+      "total": 15.5,
+      "currency": "USD"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d05",
+    "expected": {
+      "merchant": "Green Pharmacy",
+      "date": null,
+      "total": 400,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "Green Pharmacy",
+      "date": null,
+      "total": 400.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d06",
+    "expected": {
+      "merchant": "Fresh Bakery",
+      "date": "2026-04-02",
+      "total": 1890,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "Fresh Bakery",
+      "date": "2026-04-02",
+      "total": 1890.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d07",
+    "expected": {
+      "merchant": "Star Mobile Shop",
+      "date": "2026-05-09",
+      "total": 1200,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": "Star Mobile Shop",
+      "date": "2026-05-09",
+      "total": 1200.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  },
+  {
+    "id": "d08",
+    "expected": {
+      "merchant": null,
+      "date": null,
+      "total": null,
+      "currency": null
+    },
+    "actual": null,
+    "error": "Expecting value: line 1 column 1 (char 0)",
+    "fields_right": 0
+  },
+  {
+    "id": "d09",
+    "expected": {
+      "merchant": "Ali Traders",
+      "date": "2026-06-15",
+      "total": 2350,
+      "currency": null
+    },
+    "actual": null,
+    "error": "1 validation error for Receipt\ntotal\n  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='2,350', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/float_parsing",
+    "fields_right": 0
+  },
+  {
+    "id": "d10",
+    "expected": {
+      "merchant": null,
+      "date": null,
+      "total": 300,
+      "currency": "PKR"
+    },
+    "actual": {
+      "merchant": null,
+      "date": null,
+      "total": 300.0,
+      "currency": "PKR"
+    },
+    "error": null,
+    "fields_right": 4
+  }
+]
